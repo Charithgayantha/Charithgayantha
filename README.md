@@ -5,15 +5,9 @@
 
 <div align="center">
 
-<a href="https://charithgayantha.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/charith-gayantha/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:charithgayantha18@gmail.com"><img src="https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Charithgayantha&label=PROFILE+VIEWS&color=dc2626&style=flat-square" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/Charithgayantha?label=FOLLOWERS&style=flat-square&color=dc2626" alt="Followers" />
-<img src="https://img.shields.io/github/stars/Charithgayantha?affiliations=OWNER&style=flat-square&color=dc2626&label=STARS" alt="Stars" />
+<a href="https://charithgayantha.github.io/"><img src="./assets/buttons/portfolio.svg" width="170" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/charith-gayantha/"><img src="./assets/buttons/linkedin.svg" width="170" alt="LinkedIn" /></a>
+<a href="mailto:charithgayantha18@gmail.com"><img src="./assets/buttons/contact.svg" width="170" alt="Contact Me" /></a>
 
 </div>
 
@@ -80,32 +74,7 @@
 
 ## `02` — Professional Journey
 
-<img src="./assets/career-timeline.svg" width="100%" alt="Education and internship timeline" />
-
 <table>
-<tr>
-<td width="80" align="center">
-
-<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="65" alt="AI Engineering" />
-
-</td>
-<td>
-
-<h3>AI & ML Engineering Intern</h3>
-
-<strong>Guardians Solutions (Pvt) Ltd</strong>
-
-<p><code>July 2026 — December 2026</code></p>
-
-<ul>
-<li>Working on AI model development and data analysis.</li>
-<li>Integrating AI-driven features into full-stack applications.</li>
-<li>Developing practical AI and machine learning solutions.</li>
-</ul>
-
-</td>
-</tr>
-
 <tr>
 <td width="80" align="center">
 
@@ -114,11 +83,9 @@
 </td>
 <td>
 
-<h3>BSc (Hons) Information Technology</h3>
+<h3>BSc (Hons) in IT, Specializing in AI</h3>
 
 <strong>Sri Lanka Institute of Information Technology (SLIIT)</strong>
-
-<p>Specializing in Artificial Intelligence</p>
 
 <p><code>Undergraduate</code></p>
 
@@ -160,8 +127,8 @@ A full-stack technology platform featuring AI-assisted PC building, device repai
 </p>
 
 <p align="center">
-<a href="https://github.com/ramithax/TechNest"><img src="https://img.shields.io/badge/WEB_%26_BACKEND-DC2626?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://github.com/ramithax/TechNest-mobile"><img src="https://img.shields.io/badge/MOBILE-18181B?style=for-the-badge&logo=flutter&logoColor=white" /></a>
+<a href="https://github.com/ramithax/TechNest"><img src="./assets/buttons/backend.svg" width="190" alt="Web &amp; Backend" /></a>
+<a href="https://github.com/ramithax/TechNest-mobile"><img src="./assets/buttons/mobile.svg" width="170" alt="Mobile" /></a>
 </p>
 
 </td>
@@ -193,7 +160,7 @@ A machine learning-based platform for tourist demand forecasting, weather predic
 </p>
 
 <p align="center">
-<a href="https://github.com/Charithgayantha/Tourist-Demand-Forecasting-and-Decision-Support-System"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-DC2626?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/Charithgayantha/Tourist-Demand-Forecasting-and-Decision-Support-System"><img src="./assets/buttons/repository.svg" width="190" alt="View Repository" /></a>
 </p>
 
 </td>
@@ -226,7 +193,7 @@ A vehicle service management platform integrating Gemini-powered diagnostics and
 </p>
 
 <p align="center">
-<a href="https://github.com/Charithgayantha/Vehicle-Service-Management-System"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-DC2626?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/Charithgayantha/Vehicle-Service-Management-System"><img src="./assets/buttons/repository.svg" width="190" alt="View Repository" /></a>
 </p>
 
 </td>
@@ -257,7 +224,7 @@ A cross-platform vehicle rental application providing a modern and user-friendly
 </p>
 
 <p align="center">
-<a href="https://github.com/Charithgayantha/Rent-a-Car-Mobile-Application"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-DC2626?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/Charithgayantha/Rent-a-Car-Mobile-Application"><img src="./assets/buttons/repository.svg" width="190" alt="View Repository" /></a>
 </p>
 
 </td>
@@ -301,7 +268,7 @@ A modern hotel management system featuring guest management, document verificati
 </p>
 
 <p>
-A modern personal portfolio showcasing my technical skills, professional experience, education, certifications, and software development projects.
+A modern personal portfolio showcasing my technical skills, education, certifications, and software development projects.
 </p>
 
 <strong>Key Features</strong>
@@ -319,7 +286,7 @@ A modern personal portfolio showcasing my technical skills, professional experie
 </p>
 
 <p align="center">
-<a href="https://charithgayantha.github.io/"><img src="https://img.shields.io/badge/VISIT_PORTFOLIO-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://charithgayantha.github.io/"><img src="./assets/buttons/portfolio.svg" width="170" alt="Portfolio" /></a>
 </p>
 
 </td>
@@ -329,7 +296,7 @@ A modern personal portfolio showcasing my technical skills, professional experie
 
 <div align="center">
 
-<a href="https://github.com/Charithgayantha?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-18181B?style=for-the-badge&logo=github&logoColor=F87171" /></a>
+<a href="https://github.com/Charithgayantha?tab=repositories"><img src="./assets/buttons/repositories.svg" width="195" alt="All Repositories" /></a>
 
 </div>
 
@@ -488,10 +455,10 @@ software engineering, innovative projects,
 and professional collaboration.
 </p>
 
-<a href="https://charithgayantha.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/charith-gayantha/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:charithgayantha18@gmail.com"><img src="https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" /></a>
-<a href="https://github.com/Charithgayantha"><img src="https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://charithgayantha.github.io/"><img src="./assets/buttons/portfolio.svg" width="170" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/charith-gayantha/"><img src="./assets/buttons/linkedin.svg" width="170" alt="LinkedIn" /></a>
+<a href="mailto:charithgayantha18@gmail.com"><img src="./assets/buttons/contact.svg" width="170" alt="Contact Me" /></a>
+<a href="https://github.com/Charithgayantha"><img src="./assets/buttons/github.svg" width="170" alt="GitHub" /></a>
 
 </div>
 
