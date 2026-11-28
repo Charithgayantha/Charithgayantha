@@ -30,16 +30,10 @@
 </td>
 <td width="62%" valign="middle">
 
-<h3>❯ charith@github:~</h3>
-
 <pre>
-Role       : AI & ML Engineering Intern
-Company    : Guardians Solutions
+Role       : Aspiring AI & ML Engineering 
 University : SLIIT
-Degree     : BSc (Hons) IT
-Major      : Artificial Intelligence
-Location   : Sri Lanka
-Focus      : Generative AI & Agentic AI
+Degree     : BSc (Hons) in IT, Specializing in AI(UG)
 </pre>
 
 <h3>❯ Core Technologies</h3>
@@ -464,28 +458,17 @@ A modern personal portfolio showcasing my technical skills, professional experie
 
 <div align="center">
 
-<p>
-Consistently learning, experimenting, and building through code.
-</p>
+  <img
+    src="https://raw.githubusercontent.com/Charithgayantha/Charithgayantha/output/github-snake.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
 
-<a href="https://github.com/Charithgayantha"><img src="https://img.shields.io/badge/VIEW_GITHUB_ACTIVITY-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Activity" /></a>
+  <br/>
 
-</div>
-
-<!--
-CONTRIBUTION SNAKE
-
-Remove the surrounding comment markers after
-successfully generating github-snake.svg using
-the GitHub Actions workflow.
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/Charithgayantha/Charithgayantha/output/github-snake.svg" alt="Contribution Snake" />
+  <i>Turning daily contributions into continuous progress.</i>
 
 </div>
-
--->
 
 ---
 
@@ -586,8 +569,6 @@ SLIIT · 2024
 </div>
 
 ```text
-charith@github:~$ learning --roadmap
-
 Currently Exploring
 │
 ├── Generative AI & Large Language Models
