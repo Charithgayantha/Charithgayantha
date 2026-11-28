@@ -75,53 +75,19 @@
 
 ## `02` — Professional Journey
 
-<table>
-
-<tr>
-<td width="80" align="center">
-
-<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="65" alt="AI Engineering" />
-
-</td>
-<td>
-
-<p><sub>PROFESSIONAL EXPERIENCE</sub></p>
-
-<h3>AI &amp; ML Engineering Intern</h3>
-
-<strong>Guardians Solutions (Pvt) Ltd</strong>
-
-<p><code>July 2026 — December 2026</code></p>
-
-
-</td>
-</tr>
-
-<tr>
-<td width="80" align="center">
-
-<img src="https://img.icons8.com/fluency/96/graduation-cap.png" width="65" alt="Education" />
-
-</td>
-<td>
-
-<p><sub>EDUCATION</sub></p>
-
-<h3>BSc (Hons) in IT, Specializing in AI</h3>
-
-<strong>Sri Lanka Institute of Information Technology (SLIIT)</strong>
-
-<p><code>Undergraduate</code></p>
-
-</td>
-</tr>
-
-</table>
-
 <div align="center">
-  <img src="./assets/animated-divider.svg" width="100%" alt="" />
+
+  <img src="./assets/professional-journey.svg"
+       width="100%"
+       alt="Professional Experience and Education" />
+
 </div>
 
+<div align="center">
+  <img src="./assets/animated-divider.svg"
+       width="100%"
+       alt="" />
+</div>
 
 ## `03` — Featured Projects
 
@@ -367,78 +333,17 @@ A modern personal portfolio showcasing my technical skills, education, certifica
 
 ## `06` — Certifications & Credentials
 
-<table>
+<div align="center">
+  <img src="./assets/certifications.svg"
+       width="100%"
+       alt="Professional Certifications and Credentials" />
+</div>
 
-<tr>
-<td width="60" align="center">
-<img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="40" alt="Cisco" />
-</td>
-<td>
-<strong>AI Fundamentals with IBM SkillsBuild</strong>
-<br/>
-Cisco Networking Academy · 2026
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="40" alt="Cisco" />
-</td>
-<td>
-<strong>Introduction to Modern AI</strong>
-<br/>
-Cisco Networking Academy · 2026
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" alt="MongoDB" />
-</td>
-<td>
-<strong>MongoDB Data Modeling Path</strong>
-<br/>
-MongoDB · 2026
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=python&theme=dark" width="40" alt="Python" />
-</td>
-<td>
-<strong>Python Programming</strong>
-<br/>
-University of Moratuwa · 2025
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="40" alt="Cisco" />
-</td>
-<td>
-<strong>Network Technician Career Path</strong>
-<br/>
-Cisco Networking Academy · 2025
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<img src="https://img.icons8.com/fluency/96/graduation-cap.png" width="40" alt="Education" />
-</td>
-<td>
-<strong>Certificate Programme in IT Applications</strong>
-<br/>
-SLIIT · 2024
-</td>
-</tr>
-
-</table>
-
-<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
-
+<div align="center">
+  <img src="./assets/animated-divider.svg"
+       width="100%"
+       alt="" />
+</div>
 ## `07` — Current Focus
 
 <div align="center">
