@@ -1,52 +1,7 @@
-
-<!-- ===================================================== -->
-<!--                     PROFILE HEADER                    -->
-<!-- ===================================================== -->
-
+<!-- Custom self-contained animated header -->
 <div align="center">
-
-<h1>CHARITH GAYANTHA</h1>
-
-<p>
-  <strong>AI & ML Undergraduate · Full-Stack Developer</strong>
-</p>
-
+  <img src="./assets/animated-header.svg" width="100%" alt="Charith Gayantha — AI and ML undergraduate, full-stack developer" />
 </div>
-
-<table align="center">
-<tr>
-<td width="38%" align="center">
-
-<img src="https://github.com/Charithgayantha.png" width="210" alt="Charith Gayantha" />
-
-<h2>Charith Gayantha</h2>
-
-<strong>AI & ML Engineering Intern</strong>
-
-<p>Full-Stack Developer</p>
-
-<img src="https://img.shields.io/badge/STATUS-Learning_%26_Building-DC2626?style=flat-square" />
-
-</td>
-<td width="62%" valign="middle">
-
-<pre>
-Role       : Aspiring AI & ML Engineering 
-University : SLIIT
-Degree     : BSc (Hons) in IT, Specializing in AI(UG)
-</pre>
-
-<h3>❯ Core Technologies</h3>
-
-<img src="https://skillicons.dev/icons?i=python,react,flutter,dotnet,nodejs,postgres&theme=dark&perline=6" alt="Core Technologies" />
-
-<h3>❯ Current Mission</h3>
-
-Building intelligent systems that combine Artificial Intelligence and Software Engineering.
-
-</td>
-</tr>
-</table>
 
 <div align="center">
 
@@ -62,56 +17,11 @@ Building intelligent systems that combine Artificial Intelligence and Software E
 
 </div>
 
----
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-<!-- ===================================================== -->
-<!--                   DEVELOPER OVERVIEW                  -->
-<!-- ===================================================== -->
+## `01` — Technology Arsenal
 
-## `01` — Developer Overview
-
-```yaml
-name: Charith Gayantha
-location: Sri Lanka
-
-education:
-  university: SLIIT
-  degree: BSc (Hons) Information Technology
-  specialization: Artificial Intelligence
-
-experience:
-  role: AI & ML Engineering Intern
-  company: Guardians Solutions (Pvt) Ltd
-
-interests:
-  - Artificial Intelligence
-  - Machine Learning
-  - Generative AI
-  - Agentic AI
-  - Full-Stack Development
-
-currently_learning:
-  - Large Language Models
-  - Retrieval-Augmented Generation
-  - Multi-Agent Systems
-  - Production AI Applications
-
-mission: Transform ideas into intelligent solutions.
-```
-
-I am an **AI & Machine Learning undergraduate and Full-Stack Developer** passionate about building intelligent, scalable, and user-focused digital solutions.
-
-My experience combines machine learning, predictive analytics, AI-agent workflows, modern web technologies, and cross-platform mobile application development.
-
-> Building intelligent systems for the real world.
-
----
-
-<!-- ===================================================== -->
-<!--                    TECHNOLOGY STACK                   -->
-<!-- ===================================================== -->
-
-## `02` — Technology Arsenal
+<img src="./assets/technology-stack.svg" width="100%" alt="Technology categories" />
 
 <div align="center">
 
@@ -166,13 +76,11 @@ My experience combines machine learning, predictive analytics, AI-agent workflow
 
 </div>
 
----
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-<!-- ===================================================== -->
-<!--                 PROFESSIONAL EXPERIENCE               -->
-<!-- ===================================================== -->
+## `02` — Professional Journey
 
-## `03` — Professional Journey
+<img src="./assets/career-timeline.svg" width="100%" alt="Education and internship timeline" />
 
 <table>
 <tr>
@@ -218,20 +126,16 @@ My experience combines machine learning, predictive analytics, AI-agent workflow
 </tr>
 </table>
 
----
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-<!-- ===================================================== -->
-<!--                    FEATURED PROJECTS                  -->
-<!-- ===================================================== -->
-
-## `04` — Featured Projects
+## `03` — Featured Projects
 
 <table>
 
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🤖 TechNest</h3>
+<img src="./assets/projects/technest.svg" width="100%" alt="🤖 TechNest" />
 
 <p align="center">
 <strong>AI-Powered Smart Technology Platform</strong>
@@ -264,7 +168,7 @@ A full-stack technology platform featuring AI-assisted PC building, device repai
 
 <td width="50%" valign="top">
 
-<h3 align="center">📊 AI Tourism Forecasting</h3>
+<img src="./assets/projects/tourism-ai.svg" width="100%" alt="📊 AI Tourism Forecasting" />
 
 <p align="center">
 <strong>AI-Powered Decision Support System</strong>
@@ -298,7 +202,7 @@ A machine learning-based platform for tourist demand forecasting, weather predic
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🚗 AutoTech Hub</h3>
+<img src="./assets/projects/autotech.svg" width="100%" alt="🚗 AutoTech Hub" />
 
 <p align="center">
 <strong>Intelligent Vehicle Service Management</strong>
@@ -329,7 +233,7 @@ A vehicle service management platform integrating Gemini-powered diagnostics and
 
 <td width="50%" valign="top">
 
-<h3 align="center">📱 Rent-A-Car</h3>
+<img src="./assets/projects/rent-a-car.svg" width="100%" alt="📱 Rent-A-Car" />
 
 <p align="center">
 <strong>Cross-Platform Mobile Application</strong>
@@ -362,7 +266,7 @@ A cross-platform vehicle rental application providing a modern and user-friendly
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🏨 Hotel Management System</h3>
+<img src="./assets/projects/hotel.svg" width="100%" alt="🏨 Hotel Management System" />
 
 <p align="center">
 <strong>Enterprise-Style Management Platform</strong>
@@ -390,7 +294,7 @@ A modern hotel management system featuring guest management, document verificati
 
 <td width="50%" valign="top">
 
-<h3 align="center">🌐 Personal Portfolio</h3>
+<img src="./assets/projects/portfolio.svg" width="100%" alt="🌐 Personal Portfolio" />
 
 <p align="center">
 <strong>Professional Developer Portfolio</strong>
@@ -429,13 +333,11 @@ A modern personal portfolio showcasing my technical skills, professional experie
 
 </div>
 
----
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-<!-- ===================================================== -->
-<!--                   GITHUB STATISTICS                   -->
-<!-- ===================================================== -->
+## `04` — GitHub Analytics
 
-## `05` — GitHub Analytics
+<img src="./assets/metrics.svg" width="100%" alt="Public repository metrics" />
 
 <div align="center">
 
@@ -448,13 +350,9 @@ A modern personal portfolio showcasing my technical skills, professional experie
 
 </div>
 
----
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-<!-- ===================================================== -->
-<!--                  CONTRIBUTION ACTIVITY                -->
-<!-- ===================================================== -->
-
-## `06` — Contribution Activity
+## `05` — Contribution Activity
 
 <div align="center">
 
@@ -470,13 +368,9 @@ A modern personal portfolio showcasing my technical skills, professional experie
 
 </div>
 
----
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-<!-- ===================================================== -->
-<!--                     CERTIFICATIONS                    -->
-<!-- ===================================================== -->
-
-## `07` — Certifications & Credentials
+## `06` — Certifications & Credentials
 
 <table>
 
@@ -548,13 +442,9 @@ SLIIT · 2024
 
 </table>
 
----
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-<!-- ===================================================== -->
-<!--                     CURRENT FOCUS                     -->
-<!-- ===================================================== -->
-
-## `08` — Current Focus
+## `07` — Current Focus
 
 <div align="center">
 
@@ -582,13 +472,9 @@ Career Goal
 └── AI Engineer / Generative AI Engineer
 ```
 
----
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-<!-- ===================================================== -->
-<!--                       CONTACT                         -->
-<!-- ===================================================== -->
-
-## `09` — Let's Connect
+## `08` — Let's Connect
 
 <div align="center">
 
@@ -609,19 +495,11 @@ and professional collaboration.
 
 </div>
 
----
-
-<!-- ===================================================== -->
-<!--                        FOOTER                         -->
-<!-- ===================================================== -->
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
 <div align="center">
 
-<h3>LEARN. BUILD. INNOVATE. REPEAT.</h3>
-
-<p>
-<i>Turning ideas into intelligent solutions.</i>
-</p>
+<img src="./assets/animated-footer.svg" width="100%" alt="Learn. Build. Innovate. Repeat." />
 
 <img src="https://img.shields.io/badge/BUILT_WITH-PASSION-DC2626?style=for-the-badge" />
 
