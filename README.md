@@ -13,7 +13,13 @@
 
 <div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-## `01` — Technology Arsenal
+## About Me
+
+I'm an AI & Machine Learning undergraduate at SLIIT and a Full-Stack Developer passionate about building intelligent, scalable, and user-focused applications. My interests include Generative AI, Agentic AI, machine learning, and modern software engineering. I enjoy transforming innovative ideas into practical solutions while continuously learning and exploring emerging technologies.
+
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
+
+## Technology Arsenal
 
 <img src="./assets/technology-stack.svg" width="100%" alt="Technology categories" />
 
@@ -73,7 +79,7 @@
 <div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
 
-## `02` — Professional Journey
+## Professional Journey
 
 <div align="center">
 
@@ -89,7 +95,7 @@
        alt="" />
 </div>
 
-## `03` — Featured Projects
+## Featured Projects
 
 <table>
 
@@ -296,7 +302,7 @@ A modern personal portfolio showcasing my technical skills, education, certifica
 
 <div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-## `04` — GitHub Analytics
+## GitHub Analytics
 
 <img src="./assets/metrics.svg" width="100%" alt="Public repository metrics" />
 
@@ -313,7 +319,7 @@ A modern personal portfolio showcasing my technical skills, education, certifica
 
 <div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-## `05` — Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
@@ -331,7 +337,7 @@ A modern personal portfolio showcasing my technical skills, education, certifica
 
 <div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-## `06` — Certifications & Credentials
+## Certifications & Credentials
 
 <div align="center">
   <img src="./assets/certifications.svg"
@@ -345,18 +351,17 @@ A modern personal portfolio showcasing my technical skills, education, certifica
        alt="" />
 </div>
 
-
-## `07` — Current Focus
+## Current Focus
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Generative_AI-18181B?style=for-the-badge&logo=openai&logoColor=F87171" alt="Generative AI" />
-<img src="https://img.shields.io/badge/LLM_Engineering-18181B?style=for-the-badge" alt="LLM Engineering" />
-<img src="https://img.shields.io/badge/RAG_Systems-18181B?style=for-the-badge" alt="RAG Systems" />
-<img src="https://img.shields.io/badge/Agentic_AI-18181B?style=for-the-badge&logo=langchain&logoColor=F87171" alt="Agentic AI" />
-<img src="https://img.shields.io/badge/Machine_Learning-18181B?style=for-the-badge&logo=scikitlearn&logoColor=F87171" alt="Machine Learning" />
-<img src="https://img.shields.io/badge/AI_Deployment-18181B?style=for-the-badge" alt="AI Deployment" />
-<img src="https://img.shields.io/badge/Multi_Agent_Systems-18181B?style=for-the-badge" alt="Multi-Agent Systems" />
+<img src="https://img.shields.io/badge/Generative_AI-18181B?style=for-the-badge&logo=openai&logoColor=F87171" />
+<img src="https://img.shields.io/badge/LLM_Engineering-18181B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG_Systems-18181B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agentic_AI-18181B?style=for-the-badge&logo=langchain&logoColor=F87171" />
+<img src="https://img.shields.io/badge/Machine_Learning-18181B?style=for-the-badge&logo=scikitlearn&logoColor=F87171" />
+<img src="https://img.shields.io/badge/AI_Deployment-18181B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Multi_Agent_Systems-18181B?style=for-the-badge" />
 
 </div>
 
@@ -374,13 +379,9 @@ Career Goal
 └── AI Engineer / Generative AI Engineer
 ```
 
-<div align="center">
-  <img src="./assets/animated-divider.svg" width="100%" alt="" />
-</div>
+<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-
-
-## `08` — Let's Connect
+## Let's Connect
 
 <div align="center">
 
