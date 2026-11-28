@@ -344,17 +344,19 @@ A modern personal portfolio showcasing my technical skills, education, certifica
        width="100%"
        alt="" />
 </div>
+
+
 ## `07` — Current Focus
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Generative_AI-18181B?style=for-the-badge&logo=openai&logoColor=F87171" />
-<img src="https://img.shields.io/badge/LLM_Engineering-18181B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG_Systems-18181B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Agentic_AI-18181B?style=for-the-badge&logo=langchain&logoColor=F87171" />
-<img src="https://img.shields.io/badge/Machine_Learning-18181B?style=for-the-badge&logo=scikitlearn&logoColor=F87171" />
-<img src="https://img.shields.io/badge/AI_Deployment-18181B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Multi_Agent_Systems-18181B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Generative_AI-18181B?style=for-the-badge&logo=openai&logoColor=F87171" alt="Generative AI" />
+<img src="https://img.shields.io/badge/LLM_Engineering-18181B?style=for-the-badge" alt="LLM Engineering" />
+<img src="https://img.shields.io/badge/RAG_Systems-18181B?style=for-the-badge" alt="RAG Systems" />
+<img src="https://img.shields.io/badge/Agentic_AI-18181B?style=for-the-badge&logo=langchain&logoColor=F87171" alt="Agentic AI" />
+<img src="https://img.shields.io/badge/Machine_Learning-18181B?style=for-the-badge&logo=scikitlearn&logoColor=F87171" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/AI_Deployment-18181B?style=for-the-badge" alt="AI Deployment" />
+<img src="https://img.shields.io/badge/Multi_Agent_Systems-18181B?style=for-the-badge" alt="Multi-Agent Systems" />
 
 </div>
 
@@ -372,7 +374,11 @@ Career Goal
 └── AI Engineer / Generative AI Engineer
 ```
 
-<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
+<div align="center">
+  <img src="./assets/animated-divider.svg" width="100%" alt="" />
+</div>
+
+
 
 ## `08` — Let's Connect
 
