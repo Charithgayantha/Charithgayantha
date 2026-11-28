@@ -72,9 +72,31 @@
 
 <div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
+
 ## `02` — Professional Journey
 
 <table>
+
+<tr>
+<td width="80" align="center">
+
+<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="65" alt="AI Engineering" />
+
+</td>
+<td>
+
+<p><sub>PROFESSIONAL EXPERIENCE</sub></p>
+
+<h3>AI &amp; ML Engineering Intern</h3>
+
+<strong>Guardians Solutions (Pvt) Ltd</strong>
+
+<p><code>July 2026 — December 2026</code></p>
+
+
+</td>
+</tr>
+
 <tr>
 <td width="80" align="center">
 
@@ -82,6 +104,8 @@
 
 </td>
 <td>
+
+<p><sub>EDUCATION</sub></p>
 
 <h3>BSc (Hons) in IT, Specializing in AI</h3>
 
@@ -91,9 +115,13 @@
 
 </td>
 </tr>
+
 </table>
 
-<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
+<div align="center">
+  <img src="./assets/animated-divider.svg" width="100%" alt="" />
+</div>
+
 
 ## `03` — Featured Projects
 
