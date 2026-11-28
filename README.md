@@ -302,22 +302,6 @@ A modern personal portfolio showcasing my technical skills, education, certifica
 
 <div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
-## GitHub Analytics
-
-<img src="./assets/metrics.svg" width="100%" alt="Public repository metrics" />
-
-<div align="center">
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Charithgayantha&hide_border=true&background=0D1117&ring=DC2626&fire=F87171&currStreakNum=FFFFFF&currStreakLabel=F87171&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak Statistics" />
-
-<br/>
-
-<img src="https://img.shields.io/github/followers/Charithgayantha?style=for-the-badge&logo=github&color=DC2626&label=Followers" alt="Followers" />
-<img src="https://img.shields.io/github/stars/Charithgayantha?style=for-the-badge&logo=github&color=DC2626&label=Stars" alt="Stars" />
-
-</div>
-
-<div align="center"><img src="./assets/animated-divider.svg" width="100%" alt="" /></div>
 
 ## Contribution Activity
 
@@ -398,7 +382,7 @@ and professional collaboration.
 <a href="https://charithgayantha.github.io/"><img src="./assets/buttons/portfolio.svg" width="170" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/charith-gayantha/"><img src="./assets/buttons/linkedin.svg" width="170" alt="LinkedIn" /></a>
 <a href="mailto:charithgayantha18@gmail.com"><img src="./assets/buttons/contact.svg" width="170" alt="Contact Me" /></a>
-<a href="https://github.com/Charithgayantha"><img src="./assets/buttons/github.svg" width="170" alt="GitHub" /></a>
+
 
 </div>
 
@@ -407,8 +391,6 @@ and professional collaboration.
 <div align="center">
 
 <img src="./assets/animated-footer.svg" width="100%" alt="Learn. Build. Innovate. Repeat." />
-
-<img src="https://img.shields.io/badge/BUILT_WITH-PASSION-DC2626?style=for-the-badge" />
 
 <br/>
 
