@@ -1,0 +1,209 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000"
+     height="420"
+     viewBox="0 0 1000 420">
+
+  <title>Professional Journey</title>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#13151d"/>
+    </linearGradient>
+
+    <linearGradient id="iconBackground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b1c25"/>
+      <stop offset="100%" stop-color="#19171f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main card -->
+
+  <rect x="1" y="1"
+        width="998" height="418"
+        rx="18"
+        fill="url(#background)"
+        stroke="#56303a"/>
+
+  <!-- Professional experience icon -->
+
+  <rect x="28" y="30"
+        width="76" height="76"
+        rx="15"
+        fill="url(#iconBackground)"
+        stroke="#71303d"/>
+
+  <g transform="translate(44,46)"
+     fill="none"
+     stroke="#f87181"
+     stroke-width="2.8"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <rect x="4" y="12" width="36" height="28" rx="6"/>
+    <path d="M15 12V7Q15 4 18 4H26Q29 4 29 7V12"/>
+    <path d="M4 23Q22 30 40 23"/>
+    <rect x="19" y="22" width="6" height="5" rx="1"/>
+
+  </g>
+
+  <!-- Experience information -->
+
+  <g font-family="Arial, sans-serif">
+
+    <text x="128" y="43"
+          font-size="13"
+          letter-spacing="1.5"
+          fill="#a0a8b6">
+      PROFESSIONAL EXPERIENCE
+    </text>
+
+    <text x="128" y="77"
+          font-size="23"
+          font-weight="bold"
+          fill="#f5f6fa">
+      AI &amp; ML Engineering Intern
+    </text>
+
+    <text x="128" y="108"
+          font-size="18"
+          font-weight="600"
+          fill="#dce1e9">
+      Guardians Solutions (Pvt) Ltd
+    </text>
+
+    <text x="128" y="138"
+          font-size="15"
+          fill="#f87181">
+      July 2026 — December 2026
+    </text>
+
+    <text x="128" y="169"
+          font-size="15"
+          fill="#c0c6d1">
+      AI model development, data analysis and integration
+      of AI-driven features
+    </text>
+
+    <text x="128" y="191"
+          font-size="15"
+          fill="#c0c6d1">
+      into full-stack applications.
+    </text>
+
+  </g>
+
+  <!-- Rounded technology badges -->
+
+  <g font-family="Arial, sans-serif"
+     font-size="12"
+     fill="#fca5a5">
+
+    <rect x="128" y="209"
+          width="152" height="30"
+          rx="15"
+          fill="#211920"
+          stroke="#71303d"/>
+
+    <text x="204" y="228"
+          text-anchor="middle">
+      Artificial Intelligence
+    </text>
+
+    <rect x="290" y="209"
+          width="137" height="30"
+          rx="15"
+          fill="#211920"
+          stroke="#71303d"/>
+
+    <text x="358.5" y="228"
+          text-anchor="middle">
+      Machine Learning
+    </text>
+
+    <rect x="437" y="209"
+          width="110" height="30"
+          rx="15"
+          fill="#211920"
+          stroke="#71303d"/>
+
+    <text x="492" y="228"
+          text-anchor="middle">
+      Data Analysis
+    </text>
+
+    <rect x="557" y="209"
+          width="110" height="30"
+          rx="15"
+          fill="#211920"
+          stroke="#71303d"/>
+
+    <text x="612" y="228"
+          text-anchor="middle">
+      AI Integration
+    </text>
+
+  </g>
+
+  <!-- Section separator -->
+
+  <path d="M28 260H972"
+        stroke="#30363d"
+        stroke-width="1"/>
+
+  <!-- Education icon -->
+
+  <rect x="28" y="284"
+        width="76" height="76"
+        rx="15"
+        fill="url(#iconBackground)"
+        stroke="#71303d"/>
+
+  <g transform="translate(44,300)"
+     fill="none"
+     stroke="#f87181"
+     stroke-width="2.8"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <path d="M2 15L22 5L42 15L22 25Z"/>
+    <path d="M10 20V30Q22 42 34 30V20"/>
+    <path d="M42 15V32"/>
+
+  </g>
+
+  <!-- Education information -->
+
+  <g font-family="Arial, sans-serif">
+
+    <text x="128" y="297"
+          font-size="13"
+          letter-spacing="1.5"
+          fill="#a0a8b6">
+      EDUCATION
+    </text>
+
+    <text x="128" y="330"
+          font-size="23"
+          font-weight="bold"
+          fill="#f5f6fa">
+      BSc (Hons) in IT, Specializing in AI
+    </text>
+
+    <text x="128" y="361"
+          font-size="18"
+          font-weight="600"
+          fill="#dce1e9">
+      Sri Lanka Institute of Information Technology (SLIIT)
+    </text>
+
+    <text x="128" y="391"
+          font-size="15"
+          fill="#f87181">
+      Undergraduate
+    </text>
+
+  </g>
+
+</svg>
