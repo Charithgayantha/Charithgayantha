@@ -261,32 +261,44 @@ A modern hotel management system featuring guest management, document verificati
 
 <td width="50%" valign="top">
 
-<img src="./assets/projects/portfolio.svg" width="100%" alt="🌐 Personal Portfolio" />
+<img src="./assets/projects/neurolearn.svg" width="100%" alt="NeuroLearn" />
 
 <p align="center">
-<strong>Professional Developer Portfolio</strong>
+<strong>AI-Powered Adaptive Learning &amp; Assessment Platform</strong>
+<br/>
+<code>2026</code>
 </p>
 
 <p>
-A modern personal portfolio showcasing my technical skills, education, certifications, and software development projects.
+A full-stack, AI-powered educational platform combining intelligent tutoring, adaptive learning, and automated assessment.
 </p>
 
 <strong>Key Features</strong>
 
 <ul>
-<li>Modern dark theme</li>
-<li>Responsive interface</li>
-<li>Professional project showcase</li>
-<li>Downloadable CV</li>
-<li>Social media integration</li>
+<li>Curriculum-grounded AI assistance with page-level textbook citations</li>
+<li>AI-generated model papers and MCQ auto-grading</li>
+<li>Rubric-based descriptive answer evaluation</li>
+<li>Personalized learning-gap analysis</li>
+<li>Voice-enabled tutoring and teacher review of AI-suggested marks</li>
 </ul>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,github&theme=dark" />
+<strong>My Contribution</strong>
+
+<p>
+Collaborated with Team NeuroForge on developing the platform, integrating AI-powered educational workflows and full-stack learning management features.
 </p>
 
 <p align="center">
-<a href="https://charithgayantha.github.io/"><img src="./assets/buttons/portfolio.svg" width="170" alt="Portfolio" /></a>
+<img src="https://skillicons.dev/icons?i=react,python,fastapi,supabase,postgres,tailwind&amp;theme=dark" alt="React.js, Python, FastAPI, Supabase, PostgreSQL, Tailwind CSS" />
+</p>
+
+<p align="center">
+<code>SQLAlchemy</code> · <code>PyMuPDF</code> · <code>Groq Whisper</code> · <code>LLM APIs</code>
+</p>
+
+<p align="center">
+<a href="https://github.com/InnoHack2026/team-neuroforge.git"><img src="./assets/buttons/repository.svg" width="190" alt="View Repository" /></a>
 </p>
 
 </td>
