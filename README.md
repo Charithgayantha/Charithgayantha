@@ -266,7 +266,6 @@ A modern hotel management system featuring guest management, document verificati
 <p align="center">
 <strong>AI-Powered Adaptive Learning &amp; Assessment Platform</strong>
 <br/>
-<code>2026</code>
 </p>
 
 <p>
@@ -282,12 +281,6 @@ A full-stack, AI-powered educational platform combining intelligent tutoring, ad
 <li>Personalized learning-gap analysis</li>
 <li>Voice-enabled tutoring and teacher review of AI-suggested marks</li>
 </ul>
-
-<strong>My Contribution</strong>
-
-<p>
-Collaborated with Team NeuroForge on developing the platform, integrating AI-powered educational workflows and full-stack learning management features.
-</p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=react,python,fastapi,supabase,postgres,tailwind&amp;theme=dark" alt="React.js, Python, FastAPI, Supabase, PostgreSQL, Tailwind CSS" />
